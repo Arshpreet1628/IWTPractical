@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .profile {
+            background-color: white;
+            width: 60%;
+            margin: auto;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        h1::before {
+           
+            color: orange;
+        }
+
+        h1::after {
+          
+            color: orange;
+        }
+
+        p {
+            color: black;
+            font-size: 18px;
+        }
+
+        p:first-child {
+            color: blue;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: orange;
+        }
+
+        button:active {
+            background-color: green;
+        }
+
+        .details::before {
+            content: "Student Details: ";
+            font-weight: bold;
+            color: navy;
+        }
+
+        .details::after {
+            content: " ";
+            color: green;
+        }
+
+        @media (max-width: 600px) {
+            .profile {
+                width: 90%;
+                box-sizing: border-box;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1>Student Profile</h1>
+
+        <p>Name: Arshpreet Kaur</p>
+        <p>Course: B.Tech CSE</p>
+        <p>Semester: 1st</p>
+
+        <p class="details">Computer Science Student</p>
+
+        <button>View Profile</button>
+
+    </div>
+
+</body>
+</html>

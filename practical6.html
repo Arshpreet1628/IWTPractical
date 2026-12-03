@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+    <h1>College Student Registration Form</h1>
+
+    <form action="" method="get">
+        <fieldset>
+
+            <label for="name"> Name:</label>
+            <input type="text" id="name" name="name">
+            <br><br>
+
+            <label>Age:</label>
+            <input type="number" name="age" min="17" max="30">
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="text" id="email" name="email">
+            <br><br>
+
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password">
+            <br><br>
+
+            <label for="phone">Phone Number:</label>
+            <input type="text" id="phone" name="phone">
+            <br><br>
+
+            <label>Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+
+            <br><br>
+
+            <label>Clubs:</label>
+            <input type="checkbox" id="Coding club" name="Clubs" value="Coding club">
+            <label for="Coding club">Coding club</label>
+
+            <input type="checkbox" id="Sports club" name="Clubs" value="Sports club">
+            <label for="Sports club">Sports club</label>
+
+            <input type="checkbox" id="Cultural club" name="Clubs" value="Cultural club">
+            <label for="Cultural club">Cultural club</label>
+            <br><br>
+
+            <label for="course">Select Course:</label>
+            <select id="course" name="course">
+                <option value="">--Select Course--</option>
+                <option value="cse">Computer Science Engineering</option>
+                <option value="ece">Electronics and Communication Engineering</option>
+                <option value="me">Mechanical Engineering</option>
+                <option value="ce">Civil Engineering</option>
+            </select>
+            <br><br>
+
+            <label for="address">Address:</label><br>
+            <textarea id="address" name="address" rows="5" cols="40" placeholder="Enter your address"></textarea>
+            <br><br>
+
+            <input type="submit" value="Submit">
+            <input type="reset" value="Reset">
+        </fieldset>
+    </form>
+
+</body>
+
+</html>
+
+

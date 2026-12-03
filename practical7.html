@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title>Registration Form</title>
+</head>
+
+<body>
+    <h1>Student Registration Portal</h1>
+<form action="" method="get">
+    <fieldset>
+
+    <label> Name:</label>
+    <input type="text" name="name" minlength="3" maxlength="30">
+    <br><br>
+
+    <label>Age:</label>
+    <input type="number" name="age"  max="2">
+    <br><br>
+
+    <label>Roll no:</label>
+    <input type="number" name="Roll no"  max="10">
+    <br><br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male" required> Male
+    <input type="radio" name="gender" value="female"> Female
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email">
+    <br><br>
+
+    <label>Password:</label>
+    <input type="password" name="password" required minlength="8" maxlength="20">
+    <br><br>
+
+    <label>Mobile Number:</label>
+    <input type="tel" name="mobile" maxlength="10">
+    <br><br>
+
+    <label>Course:</label>
+    <select name="course" >
+        <option >Select Course</option>
+        <option>B.E. Computer Science Engineering</option>
+        <option>B.E. Electronics Engineering</option>
+        <option>B.E. Mechanical Engineering</option>
+        <option>B.E. Civil Engineering</option>
+    </select>
+    <br><br>
+
+    <label>Skills:</label>
+    <input type="checkbox" name="skill" value="c"> C Programming
+    <input type="checkbox" name="skill" value="web"> Web Development
+    <input type="checkbox" name="skill" value="python"> Python
+    <br><br>
+
+    <label>Address:</label><br>
+    <textarea name="address" minlength="10" maxlength="100" rows="4" cols="40">
+        type address
+    </textarea>
+    <br><br>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+</fieldset>
+</form>
+    
+</body>
+</html>
+

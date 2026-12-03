@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>News Portal</title>
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: white;
+        }
+
+        header {
+            background-color: brown;
+            color: white;
+            text-align: center;
+            padding: 2vw;
+            font-size: 2vw;
+        }
+
+        nav {
+            background-color: black;
+            padding: 1em;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 1em;
+        }
+
+        .news {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 2vw;
+            padding: 2vw;
+        }
+
+        .box {
+            background-color: white;
+            width: 28%;
+            padding: 1.5em;
+            box-sizing: border-box;
+        }
+
+        .box img {
+            width: 100%;
+            height: 180px;
+        }
+
+        h2 {
+            color: brown;
+        }
+
+        @media (max-width: 900px) {
+            .box {
+                width: 45%;
+            }
+
+            header {
+                font-size: 4vw;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .news {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .box {
+                width: 90%;
+            }
+
+            header {
+                font-size: 6vw;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Daily News</h1>
+        <p>Latest News and Updates</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">India</a>
+        <a href="#">Sports</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="news">
+
+        <div class="box">
+            <img src="india.jpg">
+            <h2>India News</h2>
+            <p>Latest updates and news from India.</p>
+        </div>
+
+        <div class="box">
+            <img src="sports.avif">
+            <h2>Sports News</h2>
+            <p>Get the latest sports news and updates.</p>
+        </div>
+
+        <div class="box">
+            <img src="techno.avif">
+            <h2>Technology News</h2>
+            <p>New technology and digital updates.</p>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

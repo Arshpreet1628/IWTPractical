@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Travel Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightblue;
+            margin: 0;
+            text-align: center;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            padding: 20px;
+            animation: change 2s;
+        }
+
+        @keyframes change {
+            from {
+                transform: translateY(-50px);
+            }
+
+            to {
+                transform: translateY(0);
+            }
+        }
+
+        .places {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: nowrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: white;
+            width: 220px;
+            padding: 15px;
+            border-radius: 10px;
+            transition: transform 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.05);
+        }
+
+        img {
+            width: 100%;
+            height: 150px;
+            border-radius: 8px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            cursor: pointer;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            background-color: orange;
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Travel Gallery</h1>
+        <p>Explore Beautiful Places</p>
+    </header>
+
+    <div class="places">
+
+        <div class="card">
+            <img src="manali.jpg">
+            <h2>Manali</h2>
+            <p>Beautiful mountains and snowfall.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="goa.jpg">
+            <h2>Goa</h2>
+            <p>Enjoy beaches and sunsets.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="card">
+            <img src="jaipur.jpg">
+            <h2>Jaipur</h2>
+            <p>Explore forts and beautiful places.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

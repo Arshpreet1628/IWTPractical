@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusConnect</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 0;
+        }
+
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        a:focus, input:focus, button:focus {
+            outline: 2px solid orange;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        img {
+            width: 150px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, textarea {
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: navy;
+            color: white;
+            padding: 10px;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>CampusConnect</h1>
+        <p>College Student Portal</p>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="home">
+            <h2>Welcome Students</h2>
+            <p>Welcome to our college website.</p>
+
+            <img src="students.avif" alt="College students">
+        </section>
+
+        <section id="about">
+            <h2>About Us</h2>
+            <p>This website provides college information
+            and student updates.</p>
+        </section>
+
+        <section id="courses">
+            <h2>Our Courses</h2>
+            <ul>
+                <li>CSE</li>
+                <li>IT</li>
+                <li>Mechanical</li>
+                <li>Electronics</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Feedback Form</h2>
+
+            <form>
+                <label for="name">Name:</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <label for="msg">Feedback:</label>
+                <textarea id="msg"></textarea>
+
+                <br><br>
+                <button type="submit">Submit</button>
+            </form>
+
+            <p role="status">Thank you for your feedback!</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CampusConnect 2026</p>
+    </footer>
+
+</body>
+</html>
+
